@@ -39,7 +39,7 @@ function Nt() {
 }
 var _t = Nt();
 const F = /* @__PURE__ */ ct(_t);
-var me = {}, ie = {}, Ne = {}, J = {}, te = {}, Oe = {}, Ie;
+var me = {}, ie = {}, Ne = {}, Q = {}, te = {}, Oe = {}, Ie;
 function ut() {
   return Ie || (Ie = 1, (function(e) {
     Object.defineProperty(e, "__esModule", { value: !0 }), e.Doctype = e.CDATA = e.Tag = e.Style = e.Script = e.Comment = e.Directive = e.Text = e.Root = e.isTag = e.ElementType = void 0;
@@ -530,8 +530,8 @@ function Tt() {
 }
 var ze;
 function ft() {
-  if (ze) return J;
-  ze = 1, Object.defineProperty(J, "__esModule", { value: !0 }), J.formatAttributes = c, J.hasOpenTag = o, J.escapeSpecialCharacters = m, J.revertEscapedCharacters = d, J.formatDOM = t;
+  if (ze) return Q;
+  ze = 1, Object.defineProperty(Q, "__esModule", { value: !0 }), Q.formatAttributes = c, Q.hasOpenTag = o, Q.escapeSpecialCharacters = m, Q.revertEscapedCharacters = d, Q.formatDOM = t;
   var e = /* @__PURE__ */ dt(), a = Tt();
   function i(n) {
     return a.CASE_SENSITIVE_TAG_NAMES_MAP[n];
@@ -591,7 +591,7 @@ function ft() {
     }
     return p && (N = new e.ProcessingInstruction(p.substring(0, p.indexOf(" ")).toLowerCase(), p), N.next = (_ = y[0]) !== null && _ !== void 0 ? _ : null, N.parent = s, y.unshift(N), y[1] && (y[1].prev = y[0])), y;
   }
-  return J;
+  return Q;
 }
 var Ge;
 function Ct() {
@@ -1925,7 +1925,7 @@ function Pt() {
 var Lt = Pt();
 const et = /* @__PURE__ */ ct(Lt), tt = et.default || et, Mt = {}, nt = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*$/, re = () => {
   console.log("A function wasn't passed as a props when it needed to be.");
-}, C = (e) => e == null || typeof e == "object" && Object.keys(e).length === 0 || typeof e == "string" && e.trim().length === 0, Q = () => {
+}, C = (e) => e == null || typeof e == "object" && Object.keys(e).length === 0 || typeof e == "string" && e.trim().length === 0, J = () => {
   const e = (/* @__PURE__ */ new Date()).getTimezoneOffset() * 60 * 1e3;
   return new Date((/* @__PURE__ */ new Date()).getTime() - e).toISOString().slice(0, 19).replace("T", " ");
 }, Y = (e) => {
@@ -1976,7 +1976,7 @@ const et = /* @__PURE__ */ ct(Lt), tt = et.default || et, Mt = {}, nt = /^[a-zA-
           logObject: f
         },
         errorData: { message: `${t.status} ${t.statusText} ${t.url}` },
-        dateEntered: Q()
+        dateEntered: J()
       }), o = `${m}: ${t.status} ${t.statusText} ${t.url}`;
     }).then((s) => {
       n = s, o = s;
@@ -2001,7 +2001,7 @@ const et = /* @__PURE__ */ ct(Lt), tt = et.default || et, Mt = {}, nt = /^[a-zA-
           message: s.message,
           stack: s.stack
         },
-        dateEntered: Q()
+        dateEntered: J()
       }), o = `${m}: ${de(s.name)}: ${de(s.message)}`;
     });
   }
@@ -2391,7 +2391,7 @@ const et = /* @__PURE__ */ ct(Lt), tt = et.default || et, Mt = {}, nt = /^[a-zA-
         applicationVersion: e,
         browserData: JSON.stringify(at()),
         transactionData: { loggedInUser: t, computerLog: i },
-        dateEntered: Q()
+        dateEntered: J()
       }
     ), p());
   }, [t]);
@@ -2442,7 +2442,8 @@ const et = /* @__PURE__ */ ct(Lt), tt = et.default || et, Mt = {}, nt = /^[a-zA-
       lastName: B(ne(L)),
       email: B(ne(z)),
       password: B(ne(D)),
-      updatedBy: t?.userID ?? null
+      updatedBy: t?.userID ?? null,
+      updateDate: J()
     };
     j = "Updated User Profile", Le = "PUT", ae.userID = pe, fetch(K, {
       method: Le,
@@ -2477,7 +2478,7 @@ const et = /* @__PURE__ */ ct(Lt), tt = et.default || et, Mt = {}, nt = /^[a-zA-
           computerLog: i
         },
         errorData: { message: `${P.status} ${P.statusText} ${P.url}` },
-        dateEntered: Q()
+        dateEntered: J()
       }
     ), P.status === 401 && w(!0), Promise.reject(Error(P.status + " Fetch failed."))))).then((Z) => {
       if (H = Z, C(H))
@@ -2507,7 +2508,7 @@ const et = /* @__PURE__ */ ct(Lt), tt = et.default || et, Mt = {}, nt = /^[a-zA-
               computerLog: i
             },
             errorData: { message: "No Results Returned." },
-            dateEntered: Q()
+            dateEntered: J()
           }
         );
       else if (H.transactionSuccess && !C(H.records)) {
@@ -2533,7 +2534,7 @@ const et = /* @__PURE__ */ ct(Lt), tt = et.default || et, Mt = {}, nt = /^[a-zA-
             applicationVersion: e,
             browserData: JSON.stringify(at()),
             transactionData: { dataRecord: W, previousRecord: he, loggedInUser: t, computerLog: i },
-            dateEntered: Q()
+            dateEntered: J()
           }
         ), y(`${j}: ${H.message}`);
       } else
@@ -2563,7 +2564,7 @@ const et = /* @__PURE__ */ ct(Lt), tt = et.default || et, Mt = {}, nt = /^[a-zA-
               computerLog: i
             },
             errorData: { message: H.message },
-            dateEntered: Q()
+            dateEntered: J()
           }
         );
     }).catch((Z) => {
@@ -2591,7 +2592,7 @@ const et = /* @__PURE__ */ ct(Lt), tt = et.default || et, Mt = {}, nt = /^[a-zA-
             inner: Z.inner,
             stack: Z.stack
           },
-          dateEntered: Q()
+          dateEntered: J()
         }
       ), T(!1);
     });
