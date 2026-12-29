@@ -50,6 +50,7 @@ type UserUpsert = {
   email: string | null;
   password: string | null;
   updatedBy: number | null;
+  updateDate?: string;
 };
 
 type InlineErrors = {
@@ -319,7 +320,8 @@ const Profile = ({
       lastName: convertNullEmptyString(formatTrim(txtLastName)),
       email: convertNullEmptyString(formatTrim(txtEmail)),
       password: convertNullEmptyString(formatTrim(txtPassword)),
-      updatedBy: loggedInUser?.userID ?? null
+      updatedBy: loggedInUser?.userID ?? null,
+      updateDate: getDateTime()
     };
 
     // if (transactionType === "I") {
