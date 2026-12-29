@@ -134,6 +134,7 @@ export interface User {
   lastLogin?: string;
   lastName: string;
   notes?: string;
+  noteCategoryID?: number | null;
   partnerAbbreviation?: string;
   partnerID?: number | null;
   partnerName?: string;
